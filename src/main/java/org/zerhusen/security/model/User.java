@@ -26,7 +26,6 @@ public class User {
    @Size(min = 4, max = 50)
    private String username;
 
-   @JsonIgnore
    @Column(name = "PASSWORD", length = 100)
    @NotNull
    @Size(min = 4, max = 100)
